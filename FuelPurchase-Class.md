@@ -3,7 +3,7 @@
 
 The FuelPurchase class has two attributes (Fuel_Purchase and Km_Travelled).
 
-Begin
+Begin  
 Input Fuel_Purchase
 Input Km_Travelled
 FuelEconomy = Km_Travelled/Fuel_Purchase
